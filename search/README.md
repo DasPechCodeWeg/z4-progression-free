@@ -49,8 +49,26 @@ python3 ord2json.py out.txt set.json                         # same converter; t
 | 6 | 754 | 5 to 10 min (751 to 753 within the first minutes) |
 | 7 | 2290 | about 17 min in the best of four runs; the other runs stopped at 2280 to 2289 after 40 min |
 
-## General modulus
+## General modulus: give the modulus and the dimension
 
-`perm.c` works for any m: it scans a permutation of all points of Z_m^d and adds a point if it is not the mid-point of two
-points already added (the result is reducible, removal in reverse order), with simulated annealing on the permutation.
-`./perm m d seconds seed T0`
+`nmr.c` takes any modulus m >= 2 and any dimension d. It is a plain local search on point sets with an exact reducibility
+test, and it produced all the sets in `other_moduli/`. It has none of the Z_4 speed-ups.
+
+```
+gcc -O2 -o nmr nmr.c
+./nmr 5 3 60 1 > out.txt                 # m d seconds seed [file with starting point indices]
+python3 nmr2json.py 5 3 out.txt set.json # then python3 ../check_reducible.py set.json
+```
+
+`perm.c` (`./perm m d seconds seed T0`, same output format) is a second general search: it scans a permutation of all points
+and adds a point if it is not the mid-point of two points already added, with annealing on the permutation. It is exact on
+small cases but so far weaker than `nmr.c` (34 against 36 in Z_5^3).
+
+Why `ord2.c` / `ord3.c` do not generalise directly: they use that in Z_4 all points of one parity class are mid-points of
+the same pairs, and that only pairs inside one class have mid-points. For odd m there are no such classes. For m = 8, 16 the
+classes are the residues mod m/2 and pairs from different classes interact, so the classes no longer decouple.
+
+Moduli m = 2m' with m' odd need no new search: Z_m^d = Z_2^d x Z_m'^d, two points have a mid-point only if their Z_2^d parts
+agree, and then every Z_2^d part occurs as a mid-point. Hence the largest reducible set in Z_m^d is exactly 2^d times the
+largest one in Z_m'^d (take all 2^d lifts of a best set mod m'). Example: `other_moduli/z15_2_77.json` lifts to
+`other_moduli/z30_2_308.json`, rate 308^(1/2) = 17.54 in Z_30 (compare (m+2)/2 = 16).

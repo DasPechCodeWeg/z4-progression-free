@@ -71,7 +71,9 @@ column is the best published rate I am aware of; I have checked the literature f
 | Z_8^2 | 27 | 5.196 | 5 = (m+2)/2, Elsholtz-Pach |
 | Z_12^2 | 56 | 7.483 | 7 = (m+2)/2, Elsholtz-Pach |
 | Z_16^2 | 91 | 9.539 | 9 = (m+2)/2, Elsholtz-Pach |
-| Z_5^3 | 36 | 3.302 | 35^(1/3) = 3.271 (set of Elsholtz-Lipnik-Siebenhofer, as cited in arXiv:2401.12802) |
+| Z_5^3 | 36 | 3.302 | not new: 36-point sets are known (C. Elsholtz, private communication); the published figure I had was 35 |
+| Z_15^2 | 77 | 8.774 | 8 = (m+1)/2 |
+| Z_30^2 | 308 | 17.54 | 16 = (m+2)/2; this is the 77-point set mod 15 with all four lifts |
 | Z_7^3 | 85 | 4.397 | 4 = (m+1)/2, Elsholtz-Pach |
 
 ## Contact
