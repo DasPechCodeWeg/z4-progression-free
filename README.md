@@ -5,8 +5,12 @@
 (*Caps and progression-free sets in Z_m^n*, Des. Codes Cryptogr. 88 (2020); Conjecture 3.10 in the journal version, 3.9 in arXiv:1903.08266).
 
 **Status (28 November 2026).** Found by an AI-assisted computer search (Claude) run by Ewoud Storm van 's Gravesande.
-Checked by several independent scripts. Not yet reviewed by a specialist. No published bound above 3^n was found in a
-literature search, but prior or parallel work cannot be ruled out.
+Checked by several independent scripts.
+
+**Not a first.** After I wrote to the authors, I learned that the failure of the conjecture, and an 82-point example in
+dimension 4, have been known to them since 2023. I do not know a published reference for it. What may still be useful here:
+the larger sets in dimensions 5 to 7, the proof that 82 is the exact maximum in dimension 4, the fast search (see `search/`),
+and the sets for other moduli.
 
 ## The witness
 
