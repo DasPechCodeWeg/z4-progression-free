@@ -71,4 +71,4 @@ classes are the residues mod m/2 and pairs from different classes interact, so t
 Moduli m = 2m' with m' odd need no new search: Z_m^d = Z_2^d x Z_m'^d, two points have a mid-point only if their Z_2^d parts
 agree, and then every Z_2^d part occurs as a mid-point. Hence the largest reducible set in Z_m^d is exactly 2^d times the
 largest one in Z_m'^d (take all 2^d lifts of a best set mod m'). Example: `other_moduli/z15_2_77.json` lifts to
-`other_moduli/z30_2_308.json`, rate 308^(1/2) = 17.54 in Z_30 (compare (m+2)/2 = 16).
+`other_moduli/z30_2_308.json`, rate 308^(1/2) = 17.54 in Z_30 (compare (m+2)/2 = 16 and sqrt(7/24) * 30 = 16.2).
