@@ -143,6 +143,7 @@ column is the best published rate I am aware of; I have checked the literature f
 | Z_8^4 | 751 | 5.234 | 5; lower rate than the Z_8^3 set (that would need 762 points) |
 | Z_12^2 | 56 | 7.483 | 7 = (m+2)/2, Elsholtz-Pach |
 | Z_16^2 | 91 | 9.539 | 9 = (m+2)/2, Elsholtz-Pach |
+| Z_32^2 | 309 | 17.57 | 17 = (m+2)/2; about 17.3 = sqrt(7/24) * 32. One ten-minute run of `zmc.c`, certainly not the best possible |
 | Z_5^3 | 36 | 3.302 | not new: 36-point sets are known (C. Elsholtz, private communication); the published figure I had was 35 |
 | Z_15^2 | 77 | 8.774 | about 8.1 = sqrt(7/24) * 15, Elsholtz-Proske-Sauermann |
 | Z_30^2 | 308 | 17.54 | about 16.2 = sqrt(7/24) * 30; this is the 77-point set mod 15 with all four lifts |

@@ -108,6 +108,9 @@ python3 json2zm.py set.json start.txt                # any reducible JSON (m div
 gcc -O2 -march=native -o zmx zmx.c -lm && ./zmx 8 3 120 2 0.15 out2.txt out.txt
 ```
 
+`exact_z8.cpp` is an unfinished exact search for Z_8^d (memoised search over class orders): it returns 5 for d = 1 and does
+not finish for d = 2 without symmetry reduction.
+
 `cpsat_red.py` states the problem for the CP-SAT solver of OR-tools. It proves the maximum in tiny cases (9 in Z_4^2, 5 in
 Z_8^1, 10 in Z_5^2) and gives no useful upper bound beyond that.
 
