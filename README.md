@@ -1,7 +1,7 @@
 # Progression-free sets in Z_4^n larger than 3^n
 
 **Claim.** There are subsets of Z_4^n with no three distinct points x, y, z satisfying x + z = 2y (mod 4) of size at least
-3.0197^(n - o(n)). This contradicts the conjecture r_3(Z_4^n) = (3 - o(1))^n of Elsholtz and Pach
+3.0205^(n - o(n)). This contradicts the conjecture r_3(Z_4^n) = (3 - o(1))^n of Elsholtz and Pach
 (*Caps and progression-free sets in Z_m^n*, Des. Codes Cryptogr. 88 (2020); Conjecture 3.10 in the journal version, 3.9 in arXiv:1903.08266).
 
 **Status (28 November 2026).** Found by an AI-assisted computer search (Claude) run by Ewoud Storm van 's Gravesande.
@@ -20,7 +20,7 @@ remaining points x, z satisfy x + z = 2y. Their Proposition 2.4 turns such a set
 Z_m^n of size |S|^(n/d - O(log n)). Here 82^(1/4) = 3.0092 > 3. (That preprint was later merged into arXiv:2406.12290, which no
 longer contains the proposition, so the direct proof below is the one to rely on.)
 
-Larger sets from the same search: 247 points in Z_4^5, 754 in Z_4^6, 2290 in Z_4^7 (rate 2290^(1/7) = 3.01978).
+Larger sets from the same search: 247 points in Z_4^5, 754 in Z_4^6, 2294 in Z_4^7 (rate 2294^(1/7) = 3.02054).
 An exhaustive dynamic program (`exact_dp.c`) shows the maximum in dimension d = 1, 2, 3, 4 is exactly 3, 9, 27, 82.
 
 ## Direct proof of the lifting step
@@ -39,7 +39,7 @@ every i, hence x = z. So T contains no three distinct points in progression. The
 has at least |S|^n / (n 2^d) points.
 
 The statement is about the growth rate. Counting the largest T exactly, the lifted set overtakes 3^N only at dimension N of
-about 1,600 to 1,800 for the 82-point set (depending on the ranking) and about 940 for the 2,290-point set. The conjecture
+about 1,600 to 1,800 for the 82-point set (depending on the ranking) and about 940 for the 2,290-point set (a little earlier for the 2,294-point set). The conjecture
 fails because the growth rate lim r_3(Z_4^n)^(1/n) is a supremum.
 
 ## Why 3 looked like a barrier
@@ -59,7 +59,7 @@ would give four.
 | `check_reducible.py` | From-scratch reducibility check for any of the JSON files, ignoring the stored order. `python3 check_reducible.py z4_6_754.json` |
 | `brute_force_lift.py` | Brute-force progression search (with mod-4 wrap-around) in lifted sets, with a random control. `python3 brute_force_lift.py z4_4_82.json 3` (needs numpy) |
 | `exact_dp.c` | Exhaustive DP giving the exact maxima 3, 9, 27, 82 for d = 1..4. `gcc -O2 -o exact_dp exact_dp.c && ./exact_dp 4` |
-| `z4_4_82.json`, `z4_5_247.json`, `z4_6_754.json`, `z4_7_2290.json` | The point sets. Key `removal_order` lists points as digit lists, highest class first. |
+| `z4_4_82.json`, `z4_5_247.json`, `z4_6_754.json`, `z4_7_2290.json`, `z4_7_2294.json` | The point sets. Key `removal_order` lists points as digit lists, highest class first. |
 
 ## Other moduli (same search, checked less carefully against the literature)
 

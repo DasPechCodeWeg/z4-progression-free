@@ -32,7 +32,7 @@ python3 ../check_reducible.py set.json      # independent check
 
 `ord3.c` (with `clq2.h`) searches only orders that are invariant under a group of coordinate permutations: classes in one
 orbit share a rank. With the swap of two coordinate pairs, generator `1,0,3,2,4,5,6`, it reached 2290 in dimension 7 after
-about one minute and 2291 after about nine minutes.
+about one minute and 2294 after 25 to 30 minutes (two runs), and 754 in dimension 6 after 40 seconds.
 
 ```
 gcc -O2 -o ord3 ord3.c -lm
