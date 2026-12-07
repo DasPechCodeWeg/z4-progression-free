@@ -78,8 +78,9 @@ A set with (P) is the same thing as a linear order on the 2^d parity classes plu
 that c + u + u' lies below c for all distinct u, u' in C_c. If every C_c is an affine subspace, the total is at most 3^d
 (polynomial method: the indicators of the flats c + span are linearly independent polynomials, so at most C(d,0)+...+C(d,k)
 classes have codimension at most k). This extends Theorem 3.17 of Elsholtz and Pach (3.18 in the journal version), the same bound for progression-free sets. Every gain over 3^d comes from
-a class that is not affine. The 82-point set has exactly one: five points forming a Sidon set in F_2^4, where a subspace
-would give four.
+a class that is not affine. The 82-point set has exactly one class that has to be non-affine: five points forming a Sidon
+set in F_2^4, where a subspace would give four. (As stored, two of its 8-point classes are not subspaces either, but a
+subspace of the same size fits in both.)
 
 ## Where the gain comes from
 
